@@ -2,14 +2,14 @@ group = "com.flutter.plugin.helper.capture_helper"
 version = "1.0-SNAPSHOT"
 
 buildscript {
-    ext.kotlin_version = "2.4.0"
+    ext.kotlin_version = "2.5.0"
     repositories {
         google()
         mavenCentral()
     }
 
     dependencies {
-        classpath("com.android.tools.build:gradle:9.1.0")
+        classpath("com.android.tools.build:gradle:9.5.3")
         classpath("org.jetbrains.kotlin:kotlin-gradle-plugin:$kotlin_version")
     }
 }
@@ -46,7 +46,7 @@ android {
         // ML Kit Document Scanner
         implementation("com.google.android.gms:play-services-mlkit-document-scanner:16.0.0")
 
-        testImplementation("org.jetbrains.kotlin:kotlin-test")
+        testImplementation("org.jetbrains.kotlin:kotlin-test-junit5")
     }
 
     testOptions {

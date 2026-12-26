@@ -26,10 +26,10 @@ Tout le traitement est local : aucune donnée n'est envoyée vers un serveur.
 | iOS | 13.0+ (appareil physique pour scanner) |
 | Android | API 24+ (`minSdk`), `compileSdk` 36, Google Play Services |
 | Java (build Android) | 17+ (21 recommandé) |
-| Pigeon | 29.x |
+| Pigeon | 31.x |
 | ML Kit Document Scanner | `play-services-mlkit-document-scanner:16.0.0` |
 
-Versions utilisées par l'application exemple : AGP 9.1.0, Kotlin 2.4.0, Gradle 9.3.1.
+Versions utilisées par l'application exemple : AGP 9.5.3, Kotlin 2.5.0, Gradle 9.9.4.
 
 ## 🏗️ Architecture
 
@@ -282,7 +282,7 @@ L'application hôte doit définir `NSCameraUsageDescription` dans son `Info.plis
 
 ### Configuration Gradle
 
-- `android/build.gradle` : AGP 9.1.0 et KGP 2.4.0 dans le `buildscript`, **sans** plugin `kotlin-android`
+- `android/build.gradle` : AGP 9.5.3 et KGP 2.5.0 dans le `buildscript`, **sans** plugin `kotlin-android`
   (Kotlin intégré à AGP 9). La cible JVM est définie avec `kotlin { compilerOptions { jvmTarget = JVM_17 } }`.
 - Le plugin compile avec `android.builtInKotlin=true` comme `false` dans l'application hôte.
 - Seule permission : `android.permission.CAMERA` (`uses-feature camera` non requis). Pas de permission de
