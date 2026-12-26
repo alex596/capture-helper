@@ -5,6 +5,19 @@ Toutes les modifications notables de ce projet seront documentées dans ce fichi
 Le format est basé sur [Keep a Changelog](https://keepachangelog.com/fr/1.0.0/),
 et ce projet adhère au [Semantic Versioning](https://semver.org/lang/fr/).
 
+## [Non publié]
+
+### Maintenance
+- Pigeon passé de 29 à 31, code natif et Dart régénéré
+- Android : AGP 9.5.3 et Kotlin 2.5.0 ; Gradle 9.9.4 dans l'exemple
+- Exemple : intégration CocoaPods retirée (SPM uniquement), dépendance `cupertino_icons` inutilisée supprimée
+- CI : `actions/checkout` v7 et `actions/setup-java` v6
+- Exemple : migration vers `material_ui`, Flutter 3.47 minimum (le plugin reste compatible 3.44)
+- Exemple : suppression du test `widget_test.dart`, obsolète et en échec
+
+### Corrections
+- Android : les tests unitaires Kotlin ne compilaient pas avec `android.builtInKotlin=true`
+
 ## [1.2.0] - 2026-10-20
 
 ### ⚠️ Prérequis

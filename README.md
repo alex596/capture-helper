@@ -628,6 +628,8 @@ Le plugin doit rester compatible avec les deux gestionnaires :
 
 ### Exécuter l'exemple
 
+L'application exemple requiert Flutter 3.47 ou plus (dépendance `material_ui`), le plugin reste compatible 3.44.
+
 ```bash
 cd example
 flutter run

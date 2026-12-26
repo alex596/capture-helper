@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:capture_helper/capture_helper.dart';
 import 'package:capture_helper_example/pages/scan_details_page.dart';
 
